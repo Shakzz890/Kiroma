@@ -1,0 +1,15 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "showPopup": true,
+  "forceUpdate": false,
+  "apkUrl": "https://github.com/Shakzz890/Kiroma/releases/download/v1.0.1/Kiroma-v1.0.1.apk",
+  "releaseNotesUrl": "https://github.com/Shakzz890/Kiroma/releases/tag/v1.0.1",
+  "changelog": [
+    "Fixed MegaRepo sub-repositories loading in Extensions",
+    "Added voice search and vertical search history",
+    "Fixed download storage path to /Download/Kiroma",
+    "Moved episode watch-progress ring onto the Play button",
+    "Auto-updating Mozilla Firefox User-Agent under Update Playlists"
+  ]
+}
