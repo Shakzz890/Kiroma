@@ -14,11 +14,11 @@
 ],
   "announcement": {
     "id": "1",
-    "enabled": false,
+    "enabled": true,
     "showOnce": true,
     "title": "Thank you for supporting Kiroma!",
     "message": "This app is completely free, and Kiroma is not associated with any other people or third-party groups.\n\nFollow our community for updates, or buy the devs a coffee if you find it helpful!",
-    "imageUrl": "https://raw.githubusercontent.com/Shakzz890/Kiroma/refs/heads/main/banner.png",
+    "imageUrl": "https://raw.githubusercontent.com/Shakzz890/Kiroma/refs/heads/main/assets/ThankYou.png",
     "buttons": [
       { "text": "Follow Facebook", "url": "https://www.facebook.com/share/1HXzb8CV2b" },
       { "text": "Join Discord", "url": "https://discord.gg/PXtzVaY8xr" }
