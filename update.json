@@ -1,7 +1,7 @@
 {
   "versionCode": 3,
   "versionName": "1.0.2",
-  "showPopup": false,
+  "showPopup": true,
   "forceUpdate": false,
   "apkUrl": "https://github.com/Shakzz890/Kiroma/releases/download/v1.0.1/Kiroma-v1.0.1.apk",
   "releaseNotesUrl": "https://github.com/Shakzz890/Kiroma/releases/tag/v1.0.1",
@@ -14,7 +14,7 @@
 ],
   "announcement": {
     "id": "3",
-    "enabled": false,
+    "enabled": true,
     "showOnce": false,
     "title": "Thank you for supporting Kiroma!",
     "message": "This app is completely free, and Kiroma is not associated with any other people or third-party groups.\n\nFollow our community for updates, or buy the devs a coffee if you find it helpful!",
