@@ -1,7 +1,7 @@
 {
   "versionCode": 3,
   "versionName": "1.0.2",
-  "showPopup": true,
+  "showPopup": false,
   "forceUpdate": false,
   "windowsUrl": "",
   "apkUrl": "",
