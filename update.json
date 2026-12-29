@@ -5,17 +5,13 @@
   "forceUpdate": false,
   "windowsUrl": "",
   "apkUrl": "",
-  "releaseNotesUrl": "https://github.com/Shakzz890/Kiroma/releases/tag/v1.0.1",
+  "releaseNotesUrl": "https://github.com/Shakzz890/Kiroma/releases/tag/v1.1.1",
   "changelog": [
-    "Fixed MegaRepo sub-repositories loading in Extensions",
-    "Added voice search and vertical search history",
-    "Fixed download storage path to /Download/Kiroma",
-    "Moved episode watch-progress ring onto the Play button",
-    "Auto-updating Mozilla Firefox User-Agent under Update Playlists"
+    "Test ONLY"
 ],
   "announcement": {
     "id": "4",
-    "enabled": false,
+    "enabled": true,
     "showOnce": false,
     "title": "Thank you for supporting Kiroma!",
     "message": "This app is completely free, and Kiroma is not associated with any other people or third-party groups.\n\nFollow our community for updates, or buy the devs a coffee if you find it helpful!",
