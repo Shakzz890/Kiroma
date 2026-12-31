@@ -7,7 +7,11 @@
   "apkUrl": "https://github.com/Shakzz890/Kiroma/releases/download/v1.1.0/Kiroma.v1.1.0.apk",
   "releaseNotesUrl": "https://github.com/Shakzz890/Kiroma/releases/tag/v1.1.0",
   "changelog": [
-    "Test ONLY"
+    "Improved Picture-in-Picture on Windows with full playback controls.",
+    "Improved Picture-in-Picture on Windows with full playback controls.",
+    "Improved Live TV and TV Program Guide (EPG).",
+    "Fixed subtitles displaying the original language instead of the selected language.",
+    "Improved navigation, downloads, and poster layouts."
 ],
   "announcement": {
     "id": "5",
