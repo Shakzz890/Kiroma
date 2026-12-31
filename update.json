@@ -1,16 +1,16 @@
 {
-  "versionCode": 10,
-  "versionName": "1.1.1",
-  "showPopup": false,
+  "versionCode": 7,
+  "versionName": "1.1.0",
+  "showPopup": true,
   "forceUpdate": false,
-  "windowsUrl": "",
-  "apkUrl": "",
-  "releaseNotesUrl": "https://github.com/Shakzz890/Kiroma/releases/tag/v1.1.1",
+  "windowsUrl": "https://github.com/Shakzz890/Kiroma/releases/download/v1.1.0/Kiroma-1.1.0-Windows-x64-Setup.exe",
+  "apkUrl": "https://github.com/Shakzz890/Kiroma/releases/download/v1.1.0/Kiroma.v1.1.0.apk",
+  "releaseNotesUrl": "https://github.com/Shakzz890/Kiroma/releases/tag/v1.1.0",
   "changelog": [
     "Test ONLY"
 ],
   "announcement": {
-    "id": "4",
+    "id": "5",
     "enabled": true,
     "showOnce": true,
     "title": "Thank you for supporting Kiroma!",
